@@ -1,0 +1,6 @@
+-r requirements-analysis.txt
+torch==2.14.1
+transformers==4.51.3
+xgrammar==0.1.32
+bitsandbytes==0.50.2
+accelerate==1.16.0

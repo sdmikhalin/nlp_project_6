@@ -1,0 +1,266 @@
+{
+  "pilot_ids": [
+    "multiple_163",
+    "multiple_188",
+    "multiple_189",
+    "multiple_26",
+    "multiple_28",
+    "multiple_35",
+    "multiple_57",
+    "multiple_6",
+    "multiple_62",
+    "multiple_70",
+    "simple_python_114",
+    "simple_python_12",
+    "simple_python_125",
+    "simple_python_140",
+    "simple_python_327",
+    "simple_python_377",
+    "simple_python_379",
+    "simple_python_52",
+    "simple_python_57",
+    "simple_python_71"
+  ],
+  "evaluation": [
+    {
+      "id": "simple_python_161",
+      "category": "simple_python",
+      "stage": 1
+    },
+    {
+      "id": "simple_python_143",
+      "category": "simple_python",
+      "stage": 1
+    },
+    {
+      "id": "simple_python_172",
+      "category": "simple_python",
+      "stage": 1
+    },
+    {
+      "id": "simple_python_25",
+      "category": "simple_python",
+      "stage": 1
+    },
+    {
+      "id": "simple_python_343",
+      "category": "simple_python",
+      "stage": 1
+    },
+    {
+      "id": "simple_python_337",
+      "category": "simple_python",
+      "stage": 1
+    },
+    {
+      "id": "simple_python_179",
+      "category": "simple_python",
+      "stage": 2
+    },
+    {
+      "id": "simple_python_242",
+      "category": "simple_python",
+      "stage": 2
+    },
+    {
+      "id": "simple_python_323",
+      "category": "simple_python",
+      "stage": 2
+    },
+    {
+      "id": "simple_python_85",
+      "category": "simple_python",
+      "stage": 2
+    },
+    {
+      "id": "simple_python_225",
+      "category": "simple_python",
+      "stage": 2
+    },
+    {
+      "id": "simple_python_41",
+      "category": "simple_python",
+      "stage": 2
+    },
+    {
+      "id": "multiple_73",
+      "category": "multiple",
+      "stage": 1
+    },
+    {
+      "id": "multiple_174",
+      "category": "multiple",
+      "stage": 1
+    },
+    {
+      "id": "multiple_86",
+      "category": "multiple",
+      "stage": 1
+    },
+    {
+      "id": "multiple_91",
+      "category": "multiple",
+      "stage": 1
+    },
+    {
+      "id": "multiple_12",
+      "category": "multiple",
+      "stage": 1
+    },
+    {
+      "id": "multiple_118",
+      "category": "multiple",
+      "stage": 1
+    },
+    {
+      "id": "multiple_146",
+      "category": "multiple",
+      "stage": 2
+    },
+    {
+      "id": "multiple_101",
+      "category": "multiple",
+      "stage": 2
+    },
+    {
+      "id": "multiple_117",
+      "category": "multiple",
+      "stage": 2
+    },
+    {
+      "id": "multiple_31",
+      "category": "multiple",
+      "stage": 2
+    },
+    {
+      "id": "multiple_120",
+      "category": "multiple",
+      "stage": 2
+    },
+    {
+      "id": "multiple_58",
+      "category": "multiple",
+      "stage": 2
+    },
+    {
+      "id": "parallel_187",
+      "category": "parallel",
+      "stage": 1
+    },
+    {
+      "id": "parallel_46",
+      "category": "parallel",
+      "stage": 1
+    },
+    {
+      "id": "parallel_52",
+      "category": "parallel",
+      "stage": 1
+    },
+    {
+      "id": "parallel_8",
+      "category": "parallel",
+      "stage": 1
+    },
+    {
+      "id": "parallel_159",
+      "category": "parallel",
+      "stage": 1
+    },
+    {
+      "id": "parallel_2",
+      "category": "parallel",
+      "stage": 1
+    },
+    {
+      "id": "parallel_1",
+      "category": "parallel",
+      "stage": 2
+    },
+    {
+      "id": "parallel_149",
+      "category": "parallel",
+      "stage": 2
+    },
+    {
+      "id": "parallel_144",
+      "category": "parallel",
+      "stage": 2
+    },
+    {
+      "id": "parallel_10",
+      "category": "parallel",
+      "stage": 2
+    },
+    {
+      "id": "parallel_130",
+      "category": "parallel",
+      "stage": 2
+    },
+    {
+      "id": "parallel_92",
+      "category": "parallel",
+      "stage": 2
+    },
+    {
+      "id": "parallel_multiple_153",
+      "category": "parallel_multiple",
+      "stage": 1
+    },
+    {
+      "id": "parallel_multiple_33",
+      "category": "parallel_multiple",
+      "stage": 1
+    },
+    {
+      "id": "parallel_multiple_81",
+      "category": "parallel_multiple",
+      "stage": 1
+    },
+    {
+      "id": "parallel_multiple_106",
+      "category": "parallel_multiple",
+      "stage": 1
+    },
+    {
+      "id": "parallel_multiple_16",
+      "category": "parallel_multiple",
+      "stage": 1
+    },
+    {
+      "id": "parallel_multiple_23",
+      "category": "parallel_multiple",
+      "stage": 1
+    },
+    {
+      "id": "parallel_multiple_101",
+      "category": "parallel_multiple",
+      "stage": 2
+    },
+    {
+      "id": "parallel_multiple_3",
+      "category": "parallel_multiple",
+      "stage": 2
+    },
+    {
+      "id": "parallel_multiple_105",
+      "category": "parallel_multiple",
+      "stage": 2
+    },
+    {
+      "id": "parallel_multiple_185",
+      "category": "parallel_multiple",
+      "stage": 2
+    },
+    {
+      "id": "parallel_multiple_78",
+      "category": "parallel_multiple",
+      "stage": 2
+    },
+    {
+      "id": "parallel_multiple_116",
+      "category": "parallel_multiple",
+      "stage": 2
+    }
+  ]
+}

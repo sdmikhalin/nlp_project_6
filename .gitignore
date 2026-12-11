@@ -1,0 +1,11 @@
+runs/
+.cache/
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.safetensors
+*.bin
+*.pt
+*.ckpt

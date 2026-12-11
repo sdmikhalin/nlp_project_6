@@ -1,0 +1,1555 @@
+id,category,mode,smaller,larger,change,small_raw,large_raw
+simple_python_143,simple_python,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {""name"": ""get_stock_price"", ""arguments"": {""company"": ""AAPL"", ""days"": 5, ""exchange"": ""NASDAQ""}}
+]
+```","[{""name"": ""get_stock_price"", ""arguments"": {""company"": ""AAPL"", ""days"": 5, ""exchange"": ""NASDAQ""}}]"
+simple_python_25,simple_python,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {""name"": ""calculate_final_velocity"", ""arguments"": {""height"": 150}}
+]
+```","[
+    {
+        ""name"": ""calculate_final_velocity"",
+        ""arguments"": {
+            ""height"": 150,
+            ""initial_velocity"": 0,
+            ""gravity"": 9.81
+        }
+    }
+]"
+simple_python_337,simple_python,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {""name"": ""poker_game_winner"", ""arguments"": {""players"": [""Alex"", ""Sam"", ""Robert"", ""Steve""], ""cards"": {""Alex"": [""A of spades"", ""K of spades""], ""Sam"": [""2 of diamonds"", ""3 of clubs""], ""Robert"": [""Q of hearts"", ""10 of hearts""], ""Steve"": [""4 of spades"", ""5 of spades""]}}
+]
+```","[
+  {
+    ""name"": ""poker_game_winner"",
+    ""arguments"": {
+      ""players"": [""Alex"", ""Sam"", ""Robert"", ""Steve""],
+      ""cards"": {
+        ""Alex"": [""A of spades"", ""K of spades""],
+        ""Sam"": [""2 of diamonds"", ""3 of clubs""],
+        ""Robert"": [""Q of hearts"", ""10 of hearts""],
+        ""Steve"": [""4 of spades"", ""5 of spades""]
+      }
+    }
+  }
+]"
+simple_python_85,simple_python,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {
+    ""name"": ""geo_distance.calculate"",
+    ""arguments"": {
+      ""start_location"": ""Boston, MA"",
+      ""end_location"": ""Washington, D.C."",
+      ""units"": ""miles""
+    }
+  }
+]
+```","[
+  {
+    ""name"": ""geo_distance.calculate"",
+    ""arguments"": {
+      ""start_location"": ""Boston, MA"",
+      ""end_location"": ""Washington, D.C.""
+    }
+  }
+]"
+simple_python_225,simple_python,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {""name"": ""psych_research.get_preference"", ""arguments"": {""category"": ""reading"", ""option_one"": ""digital reading"", ""option_two"": ""physical books""}}
+]
+```","[
+  {
+    ""name"": ""psych_research.get_preference"",
+    ""arguments"": {
+      ""category"": ""reading"",
+      ""option_one"": ""digital reading"",
+      ""option_two"": ""physical books""
+    }
+  }
+]"
+simple_python_41,simple_python,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {""name"": ""electromagnetic_force"", ""arguments"": {""charge1"": 5, ""charge2"": 7, ""distance"": 3}}
+]
+```","[
+  {
+    ""name"": ""electromagnetic_force"",
+    ""arguments"": {
+      ""charge1"": 5,
+      ""charge2"": 7,
+      ""distance"": 3
+    }
+  }
+]"
+multiple_174,multiple,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[""{""name"": ""sports_ranking"", ""arguments"": {""team"": ""Manchester United"", ""league"": ""Premier League""}}]
+```","[
+  {
+    ""name"": ""sports_ranking"",
+    ""arguments"": {
+      ""team"": ""Manchester United"",
+      ""league"": ""Premier League""
+    }
+  }
+]"
+multiple_86,multiple,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {""name"": ""BoardGameGeek.recommend"", ""arguments"": {""numPlayers"": 2, ""category"": ""strategy""}}
+]
+```","[
+  {
+    ""name"": ""BoardGameGeek.recommend"",
+    ""arguments"": {
+      ""numPlayers"": 2,
+      ""category"": ""strategy""
+    }
+  }
+]"
+multiple_91,multiple,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {""name"": ""recipe.find"", ""arguments"": {""mainIngredient"": ""apple"", ""ingredientLimit"": 4}}
+]
+```","[
+  {
+    ""name"": ""recipe.find"",
+    ""arguments"": {
+      ""mainIngredient"": ""apple"",
+      ""ingredientLimit"": 4
+    }
+  }
+]"
+multiple_118,multiple,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {
+    ""name"": ""imdb.find_movies_by_actor"",
+    ""arguments"": {
+      ""actor_name"": ""Leonardo DiCaprio"",
+      ""year"": 2010
+    }
+  }
+]
+```","[
+  {
+    ""name"": ""imdb.find_movies_by_actor"",
+    ""arguments"": {
+      ""actor_name"": ""Leonardo DiCaprio"",
+      ""year"": 2010
+    }
+  }
+]"
+multiple_31,multiple,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {""name"": ""geometry_rectangle.calculate"", ""arguments"": {""width"": 7, ""length"": 10}}
+]
+```","[
+  {
+    ""name"": ""geometry_rectangle.calculate"",
+    ""arguments"": {
+      ""width"": 7,
+      ""length"": 10
+    }
+  }
+]"
+parallel_52,parallel,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {""name"": ""restaurant_finder"", ""arguments"": {""location"": ""New York"", ""cuisine"": ""Italian"", ""preferences"": [""Vegetarian"", ""Delivery""]}},
+  {""name"": ""restaurant_finder"", ""arguments"": {""location"": ""Los Angeles"", ""cuisine"": ""Japanese"", ""preferences"": [""Delivery""]}}
+]
+```","[
+  {
+    ""name"": ""restaurant_finder"",
+    ""arguments"": {
+      ""location"": ""New York, NY"",
+      ""cuisine"": ""Italian"",
+      ""preferences"": [""Vegetarian""]
+    }
+  },
+  {
+    ""name"": ""restaurant_finder"",
+    ""arguments"": {
+      ""location"": ""Los Angeles, CA"",
+      ""cuisine"": ""Japanese"",
+      ""preferences"": [""Delivery""]
+    }
+  }
+]"
+parallel_8,parallel,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {""name"": ""database_us_census.get_population"", ""arguments"": {""area"": ""New York City, NY"", ""type"": ""city"", ""year"": 2023}},
+  {""name"": ""database_us_census.get_population"", ""arguments"": {""area"": ""Los Angeles, CA"", ""type"": ""city"", ""year"": 2023}},
+  {""name"": ""database_us_census.get_population"", ""arguments"": {""area"": ""Alaska, USA"", ""type"": ""country"", ""year"": 2023}},
+  {""name"": ""database_us_census.get_population"", ""arguments"": {""area"": ""New York City, NY"", ""type"": ""city"", ""year"": 2022}}
+]
+```","[
+  {
+    ""name"": ""database_us_census.get_population"",
+    ""arguments"": {
+      ""area"": ""New York City"",
+      ""type"": ""city"",
+      ""year"": 2000
+    }
+  },
+  {
+    ""name"": ""database_us_census.get_population"",
+    ""arguments"": {
+      ""area"": ""Los Angeles"",
+      ""type"": ""city"",
+      ""year"": 2000
+    }
+  },
+  {
+    ""name"": ""database_us_census.get_population"",
+    ""arguments"": {
+      ""area"": ""Alaska"",
+      ""type"": ""state"",
+      ""year"": 2000
+    }
+  },
+  {
+    ""name"": ""database_us_census.get_population"",
+    ""arguments"": {
+      ""area"": ""USA"",
+      ""type"": ""country"",
+      ""year"": 2000
+    }
+  }
+]"
+parallel_159,parallel,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {""name"": ""probability.dice_roll"", ""arguments"": {""desired_number"": 4, ""number_of_rolls"": 3, ""die_sides"": 6}},
+  {""name"": ""probability.dice_roll"", ""arguments"": {""desired_number"": 2, ""number_of_rolls"": 2, ""die_sides"": 6}},
+  {""name"": ""probability.dice_roll"", ""arguments"": {""desired_number"": 7, ""number_of_rolls"": 2, ""die_sides"": 8}}
+]
+```","[
+  {
+    ""name"": ""probability.dice_roll"",
+    ""arguments"": {
+      ""desired_number"": 4,
+      ""number_of_rolls"": 3,
+      ""die_sides"": 6
+    }
+  },
+  {
+    ""name"": ""probability.dice_roll"",
+    ""arguments"": {
+      ""desired_number"": 2,
+      ""number_of_rolls"": 2,
+      ""die_sides"": 6
+    }
+  },
+  {
+    ""name"": ""probability.dice_roll"",
+    ""arguments"": {
+      ""desired_number"": 7,
+      ""number_of_rolls"": 2,
+      ""die_sides"": 8
+    }
+  }
+]"
+parallel_1,parallel,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {""name"": ""calculate_em_force"", ""arguments"": {""b_field"": 5, ""area"": 2, ""d_time"": 4}},
+  {""name"": ""calculate_em_force"", ""arguments"": {""b_field"": 5, ""area"": 2, ""d_time"": 10}}
+]
+```","[
+  {
+    ""name"": ""calculate_em_force"",
+    ""arguments"": {
+      ""b_field"": 5,
+      ""area"": 2,
+      ""d_time"": 4
+    }
+  },
+  {
+    ""name"": ""calculate_em_force"",
+    ""arguments"": {
+      ""b_field"": 5,
+      ""area"": 2,
+      ""d_time"": 10
+    }
+  }
+]"
+parallel_149,parallel,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {""name"": ""calculate_distance"", ""arguments"": {""body1"": ""Mars"", ""body2"": ""Venus"", ""unit"": ""miles""}},
+  {""name"": ""calculate_distance"", ""arguments"": {""body1"": ""Mars"", ""body2"": ""Jupiter"", ""unit"": ""miles""}}
+]
+```","[
+  {
+    ""name"": ""calculate_distance"",
+    ""arguments"": {
+      ""body1"": ""Mars"",
+      ""body2"": ""Venus"",
+      ""unit"": ""miles""
+    }
+  },
+  {
+    ""name"": ""calculate_distance"",
+    ""arguments"": {
+      ""body1"": ""Mars"",
+      ""body2"": ""Jupiter"",
+      ""unit"": ""miles""
+    }
+  }
+]"
+parallel_144,parallel,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {""name"": ""math.factorial"", ""arguments"": {""number"": 5}},
+  {""name"": ""math.factorial"", ""arguments"": {""number"": 3}},
+  {""name"": ""math.factorial"", ""arguments"": {""number"": 4}},
+  {""name"": ""math.factorial"", ""arguments"": {""number"": 2}}
+]
+```","[
+  {""name"": ""math.factorial"", ""arguments"": {""number"": 5}},
+  {""name"": ""math.factorial"", ""arguments"": {""number"": 3}},
+  {""name"": ""math.factorial"", ""arguments"": {""number"": 4}},
+  {""name"": ""math.factorial"", ""arguments"": {""number"": 2}}
+]"
+parallel_10,parallel,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {""name"": ""math.pythagoras"", ""arguments"": {""a"": 3, ""b"": 4}}
+]
+```","[
+  {
+    ""name"": ""math.pythagoras"",
+    ""arguments"": {
+      ""a"": 3,
+      ""b"": 4
+    }
+  },
+  {
+    ""name"": ""math.pythagoras"",
+    ""arguments"": {
+      ""a"": 5,
+      ""b"": 12
+    }
+  }
+]"
+parallel_130,parallel,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {""name"": ""find_restaurants"", ""arguments"": {""location"": ""New York"", ""food_type"": ""Italian"", ""number"": 4, ""dietary_requirements"": [""vegan"", ""gluten-free""]},
+  {""name"": ""find_restaurants"", ""arguments"": {""location"": ""Los Angeles"", ""food_type"": ""Italian"", ""number"": 4, ""dietary_requirements"": [""vegan"", ""gluten-free""]}}
+]
+```","[
+  {
+    ""name"": ""find_restaurants"",
+    ""arguments"": {
+      ""location"": ""New York"",
+      ""food_type"": ""Italian"",
+      ""number"": 4,
+      ""dietary_requirements"": [""vegan"", ""gluten-free""]
+    }
+  },
+  {
+    ""name"": ""find_restaurants"",
+    ""arguments"": {
+      ""location"": ""Los Angeles"",
+      ""food_type"": ""Italian"",
+      ""number"": 4,
+      ""dietary_requirements"": [""vegan"", ""gluten-free""]
+    }
+  }
+]"
+parallel_multiple_153,parallel_multiple,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {
+    ""name"": ""run_linear_regression"",
+    ""arguments"": {
+      ""predictors"": [""age"", ""income"", ""education level""],
+      ""target"": ""job satisfaction"",
+      ""standardize"": true
+    }
+  },
+  {
+    ""name"": ""travel_itinerary_generator"",
+    ""arguments"": {
+      ""destination"": ""Paris"",
+      ""days"": 7,
+      ""daily_budget"": 200,
+      ""exploration_type"": ""urban""
+    }
+  },
+  {
+    ""name"": ""find_recipe"",
+    ""arguments"": {
+      ""recipeName"": ""Chicken Alfredo""
+    }
+  },
+  {
+    ""name"": ""cooking_conversion.convert"",
+    ""arguments"": {
+      ""quantity"": 2,
+      ""from_unit"": ""cups"",
+      ""to_unit"": ""grams"",
+      ""item"": ""flour""
+    }
+  }
+]
+```","[
+  {
+    ""name"": ""travel_itinerary_generator"",
+    ""arguments"": {
+      ""destination"": ""Paris"",
+      ""days"": 7,
+      ""daily_budget"": 200,
+      ""exploration_type"": ""urban""
+    }
+  },
+  {
+    ""name"": ""cooking_conversion.convert"",
+    ""arguments"": {
+      ""quantity"": 2,
+      ""from_unit"": ""cups"",
+      ""to_unit"": ""grams"",
+      ""item"": ""flour""
+    }
+  },
+  {
+    ""name"": ""find_recipe"",
+    ""arguments"": {
+      ""recipeName"": ""Chicken Alfredo"",
+      ""maxCalories"": 800
+    }
+  },
+  {
+    ""name"": ""run_linear_regression"",
+    ""arguments"": {
+      ""predictors"": [""age"", ""income"", ""education level""],
+      ""target"": ""job satisfaction"",
+      ""standardize"": true
+    }
+  }
+]"
+parallel_multiple_33,parallel_multiple,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {""name"": ""supermarket.find_in_city"", ""arguments"": {""city"": ""Los Angeles"", ""state"": ""California"", ""openNow"": true}},
+  {""name"": ""sightseeing.popular_in_city"", ""arguments"": {""city"": ""Miami"", ""state"": ""Florida"", ""kidsFriendly"": true}}
+]
+```","[
+  {
+    ""name"": ""supermarket.find_in_city"",
+    ""arguments"": {
+      ""city"": ""Los Angeles"",
+      ""state"": ""California""
+    }
+  },
+  {
+    ""name"": ""sightseeing.popular_in_city"",
+    ""arguments"": {
+      ""city"": ""Miami"",
+      ""state"": ""Florida""
+    }
+  }
+]"
+parallel_multiple_81,parallel_multiple,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {""name"": ""geometry_rectangle.calculate"", ""arguments"": {""width"": 30, ""length"": 50}},
+  {""name"": ""geometry_square.calculate"", ""arguments"": {""side"": 5}},
+  {""name"": ""geometry_circle.calculate"", ""arguments"": {""radius"": 3}}
+]
+```","[
+  {
+    ""name"": ""geometry_rectangle.calculate"",
+    ""arguments"": {
+      ""width"": 30,
+      ""length"": 50
+    }
+  },
+  {
+    ""name"": ""geometry_square.calculate"",
+    ""arguments"": {
+      ""side"": 5
+    }
+  },
+  {
+    ""name"": ""geometry_circle.calculate"",
+    ""arguments"": {
+      ""radius"": 3
+    }
+  }
+]"
+parallel_multiple_16,parallel_multiple,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {""name"": ""calculate_factorial"", ""arguments"": {""number"": 8}},
+  {""name"": ""generate_prime"", ""arguments"": {""start"": 1, ""end"": 50}}
+]
+```","[
+  {
+    ""name"": ""calculate_factorial"",
+    ""arguments"": {
+      ""number"": 8
+    }
+  },
+  {
+    ""name"": ""generate_prime"",
+    ""arguments"": {
+      ""start"": 1,
+      ""end"": 50
+    }
+  }
+]"
+parallel_multiple_23,parallel_multiple,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {""name"": ""financial_ratio.net_profit_margin"", ""arguments"": {""net_income"": 20000, ""total_revenue"": 100000}},
+  {""name"": ""financial_ratio.debt_ratio"", ""arguments"": {""total_liabilities"": 10000, ""total_assets"": 30000}}
+]
+```","[
+  {
+    ""name"": ""financial_ratio.net_profit_margin"",
+    ""arguments"": {
+      ""net_income"": 20000,
+      ""total_revenue"": 100000
+    }
+  },
+  {
+    ""name"": ""financial_ratio.debt_ratio"",
+    ""arguments"": {
+      ""total_liabilities"": 10000,
+      ""total_assets"": 30000
+    }
+  }
+]"
+parallel_multiple_101,parallel_multiple,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {""name"": ""avg_closing_price"", ""arguments"": {""company"": ""Microsoft"", ""days"": 30}},
+  {""name"": ""total_revenue"", ""arguments"": {""company"": ""Apple"", ""days"": 30}},
+  {""name"": ""volume_traded"", ""arguments"": {""company"": ""Microsoft"", ""days"": 30}},
+  {""name"": ""volume_traded"", ""arguments"": {""company"": ""Apple"", ""days"": 30}}
+]
+```","[
+  {
+    ""name"": ""avg_closing_price"",
+    ""arguments"": {
+      ""company"": ""Microsoft"",
+      ""days"": 30,
+      ""data_source"": ""yahoo finance""
+    }
+  },
+  {
+    ""name"": ""total_revenue"",
+    ""arguments"": {
+      ""company"": ""Apple"",
+      ""days"": 30,
+      ""data_source"": ""google finance""
+    }
+  },
+  {
+    ""name"": ""volume_traded"",
+    ""arguments"": {
+      ""company"": ""Microsoft"",
+      ""days"": 30,
+      ""data_source"": ""yahoo finance""
+    }
+  },
+  {
+    ""name"": ""volume_traded"",
+    ""arguments"": {
+      ""company"": ""Apple"",
+      ""days"": 30,
+      ""data_source"": ""yahoo finance""
+    }
+  }
+]"
+parallel_multiple_3,parallel_multiple,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {""name"": ""get_rectangle_property"", ""arguments"": {""perimeter"": 14, ""area"": 15, ""property"": ""length"", ""tolerance"": 0.1}},
+  {""name"": ""get_rectangle_property"", ""arguments"": {""perimeter"": 14, ""area"": 15, ""property"": ""width"", ""tolerance"": 0.1}}
+]
+```","[
+  {
+    ""name"": ""get_rectangle_property"",
+    ""arguments"": {
+      ""perimeter"": 14,
+      ""area"": 15,
+      ""property"": ""length""
+    }
+  },
+  {
+    ""name"": ""get_rectangle_property"",
+    ""arguments"": {
+      ""perimeter"": 14,
+      ""area"": 15,
+      ""property"": ""width""
+    }
+  }
+]"
+parallel_multiple_105,parallel_multiple,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {""name"": ""geodistance.find"", ""arguments"": {""origin"": ""New York"", ""destination"": ""London"", ""unit"": ""miles""}},
+  {""name"": ""timezones.get_difference"", ""arguments"": {""city1"": ""New York"", ""city2"": ""London""}},
+  {""name"": ""flights.search"", ""arguments"": {""from_city"": ""New York"", ""to_city"": ""London"", ""date"": ""next friday""}},
+  {""name"": ""geodistance.find"", ""arguments"": {""origin"": ""London"", ""destination"": ""Paris"", ""unit"": ""miles""}}
+]
+```","[
+  {
+    ""name"": ""geodistance.find"",
+    ""arguments"": {
+      ""origin"": ""New York"",
+      ""destination"": ""London"",
+      ""unit"": ""kilometers""
+    }
+  },
+  {
+    ""name"": ""timezones.get_difference"",
+    ""arguments"": {
+      ""city1"": ""New York"",
+      ""city2"": ""London""
+    }
+  },
+  {
+    ""name"": ""flights.search"",
+    ""arguments"": {
+      ""from_city"": ""New York"",
+      ""to_city"": ""London"",
+      ""date"": ""next friday""
+    }
+  },
+  {
+    ""name"": ""geodistance.find"",
+    ""arguments"": {
+      ""origin"": ""London"",
+      ""destination"": ""Paris"",
+      ""unit"": ""miles""
+    }
+  }
+]"
+parallel_multiple_185,parallel_multiple,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {
+    ""name"": ""metropolitan_museum.get_top_artworks"",
+    ""arguments"": {
+      ""number"": 10,
+      ""sort_by"": ""popularity""
+    }
+  },
+  {
+    ""name"": ""metropolitan_museum.get_top_artworks"",
+    ""arguments"": {
+      ""number"": 5,
+      ""sort_by"": ""chronological""
+    }
+  },
+  {
+    ""name"": ""lawsuit_search"",
+    ""arguments"": {
+      ""company"": ""Google"",
+      ""start_date"": ""2020-01-01"",
+      ""location"": ""California""
+    }
+  },
+  {
+    ""name"": ""lawsuit_search"",
+    ""arguments"": {
+      ""company"": ""Microsoft"",
+      ""start_date"": ""2018-01-01"",
+      ""location"": ""New York""
+    }
+  }
+]
+```","[
+  {
+    ""name"": ""metropolitan_museum.get_top_artworks"",
+    ""arguments"": {
+      ""number"": 10,
+      ""sort_by"": ""popularity""
+    }
+  },
+  {
+    ""name"": ""metropolitan_museum.get_top_artworks"",
+    ""arguments"": {
+      ""number"": 5,
+      ""sort_by"": ""chronological""
+    }
+  },
+  {
+    ""name"": ""lawsuit_search"",
+    ""arguments"": {
+      ""company"": ""Google"",
+      ""start_date"": ""2020-01-01"",
+      ""location"": ""California"",
+      ""status"": ""ongoing""
+    }
+  },
+  {
+    ""name"": ""lawsuit_search"",
+    ""arguments"": {
+      ""company"": ""Microsoft"",
+      ""start_date"": ""2018-01-01"",
+      ""location"": ""New York"",
+      ""status"": ""settled""
+    }
+  }
+]"
+parallel_multiple_116,parallel_multiple,baseline,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"```json
+[
+  {""name"": ""exhibition_info"", ""arguments"": {""museum_name"": ""Louvre"", ""month"": 3}},
+  {""name"": ""restaurant_info"", ""arguments"": {""location"": ""Paris"", ""food_type"": ""Italian""}}
+]
+```","[
+  {
+    ""name"": ""exhibition_info"",
+    ""arguments"": {
+      ""museum_name"": ""Louvre"",
+      ""month"": 3
+    }
+  },
+  {
+    ""name"": ""restaurant_info"",
+    ""arguments"": {
+      ""location"": ""Paris"",
+      ""food_type"": ""Italian""
+    }
+  },
+  {
+    ""name"": ""restaurant_info"",
+    ""arguments"": {
+      ""location"": ""Paris"",
+      ""food_type"": ""Chinese""
+    }
+  }
+]"
+simple_python_161,simple_python,baseline,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,gained,"{""name"": ""crime_statute_lookup"", ""arguments"": {""jurisdiction"": ""California"", ""crime"": ""theft"", ""detail_level"": ""detailed""}}","[{""name"": ""crime_statute_lookup"", ""arguments"": {""jurisdiction"": ""California"", ""crime"": ""theft"", ""detail_level"": ""detailed""}}]"
+simple_python_343,simple_python,baseline,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,gained,"```json
+[
+    {
+        ""name"": ""game_stats.fetch_player_statistics"",
+        ""arguments"": {
+            ""game"": ""Zelda"",
+            ""username"": ""Sam"",
+            ""platform"": ""Switch""
+        }
+    }
+]
+```","[{""name"": ""game_stats.fetch_player_statistics"", ""arguments"": {""game"": ""Zelda"", ""username"": ""Sam"", ""platform"": ""Switch""}}]"
+simple_python_179,simple_python,baseline,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,gained,"```json
+[
+    {
+        ""name"": ""find_latest_court_case"",
+        ""arguments"": {
+            ""company1"": ""Apple"",
+            ""company2"": ""Samsung"",
+            ""country"": ""USA""
+        }
+    }
+]
+```","[{""name"": ""find_latest_court_case"", ""arguments"": {""company1"": ""Apple"", ""company2"": ""Samsung"", ""country"": ""USA""}}]"
+simple_python_242,simple_python,baseline,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,gained,"{""name"": ""get_scientist_for_discovery"", ""arguments"": {""discovery"": ""theory of evolution""}}","[{""name"": ""get_scientist_for_discovery"", ""arguments"": {""discovery"": ""theory of evolution""}}]"
+simple_python_323,simple_python,baseline,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,gained,"{""name"": ""sports_ranking.get_top_player"", ""arguments"": {""sport"": ""tennis"", ""gender"": ""women""}}","[{""name"": ""sports_ranking.get_top_player"", ""arguments"": {""sport"": ""tennis"", ""gender"": ""women""}}]"
+multiple_174,multiple,baseline,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,lost,"[
+  {
+    ""name"": ""sports_ranking"",
+    ""arguments"": {
+      ""team"": ""Manchester United"",
+      ""league"": ""Premier League""
+    }
+  }
+]","{""name"": ""sports_ranking"", ""arguments"": {""team"": ""Manchester United"", ""league"": ""Premier League""}}"
+multiple_86,multiple,baseline,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,lost,"[
+  {
+    ""name"": ""BoardGameGeek.recommend"",
+    ""arguments"": {
+      ""numPlayers"": 2,
+      ""category"": ""strategy""
+    }
+  }
+]","{""name"": ""BoardGameGeek.recommend"", ""arguments"": {""numPlayers"": 2, ""category"": ""strategy"", ""difficulty"": ""beginner""}}"
+multiple_91,multiple,baseline,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,lost,"[
+  {
+    ""name"": ""recipe.find"",
+    ""arguments"": {
+      ""mainIngredient"": ""apple"",
+      ""ingredientLimit"": 4
+    }
+  }
+]","{""name"": ""recipe.find"", ""arguments"": {""mainIngredient"": ""apple"", ""ingredientLimit"": 4}}"
+multiple_12,multiple,baseline,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,gained,"```json
+[
+    {
+        ""name"": ""corporate_finance.calculate_YOY_growth_rate"",
+        ""arguments"": {
+            ""company_name"": ""Tech Inc"",
+            ""year1"": 2019,
+            ""year1_revenue"": 1000000,
+            ""year2"": 2020,
+            ""year2_revenue"": 1200000
+        }
+    }
+]
+```","[{""name"": ""corporate_finance.calculate_YOY_growth_rate"", ""arguments"": {""company_name"": ""Tech Inc"", ""year1"": 2019, ""year1_revenue"": 1000000, ""year2"": 2020, ""year2_revenue"": 1200000}}]"
+multiple_118,multiple,baseline,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,lost,"[
+  {
+    ""name"": ""imdb.find_movies_by_actor"",
+    ""arguments"": {
+      ""actor_name"": ""Leonardo DiCaprio"",
+      ""year"": 2010
+    }
+  }
+]","{""name"": ""imdb.find_movies_by_actor"", ""arguments"": {""actor_name"": ""Leonardo DiCaprio"", ""year"": 2010}}"
+multiple_101,multiple,baseline,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,gained,"```json
+[
+    {
+        ""name"": ""math.gcd"",
+        ""arguments"": {
+            ""num1"": 12,
+            ""num2"": 18
+        }
+    }
+]
+```","[{""name"": ""math.gcd"", ""arguments"": {""num1"": 12, ""num2"": 18}}]"
+multiple_117,multiple,baseline,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,gained,"```json
+[
+    {
+        ""name"": ""calculate_BMI"",
+        ""arguments"": {
+            ""weight_kg"": 70,
+            ""height_m"": 1.75
+        }
+    }
+]
+```","[{""name"": ""calculate_BMI"", ""arguments"": {""weight_kg"": 70, ""height_m"": 1.75}}]"
+parallel_187,parallel,baseline,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,gained,"[
+  {
+    ""name"": ""get_air_quality"",
+    ""arguments"": {
+      ""location"": ""New York City"",
+      ""detail"": true
+    }
+  },
+  {
+    ""name"": ""get_air_quality"",
+    ""arguments"": {
+      ""location"": ""New York City"",
+      ""detail"": true
+    }
+  },
+  {
+    ""name"": ""get_air_quality"",
+    ""arguments"": {
+      ""location"": ""New York City"",
+      ""detail"": true
+    }
+  }
+]","[
+  {""name"": ""get_air_quality"", ""arguments"": {""location"": ""New York City"", ""detail"": true, ""historical"": ""2023-05-05""}},
+  {""name"": ""get_air_quality"", ""arguments"": {""location"": ""New York City"", ""detail"": true, ""historical"": ""2023-05-04""}},
+  {""name"": ""get_air_quality"", ""arguments"": {""location"": ""New York City"", ""detail"": true, ""historical"": ""2023-05-03""}}
+]"
+parallel_46,parallel,baseline,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,gained,"[
+  {
+    ""name"": ""calculate_winning_percentage"",
+    ""arguments"": {
+      ""team"": ""Lakers"",
+      ""season"": 2018
+    }
+  },
+  {
+    ""name"": ""calculate_winning_percentage"",
+    ""arguments"": {
+      ""team"": ""Bulls"",
+      ""season"": 2020
+    }
+  }
+]","[{""name"": ""calculate_winning_percentage"", ""arguments"": {""team"": ""Lakers"", ""season"": 2018}}, {""name"": ""calculate_winning_percentage"", ""arguments"": {""team"": ""Bulls"", ""season"": 2018}}, {""name"": ""calculate_winning_percentage"", ""arguments"": {""team"": ""Lakers"", ""season"": 2020}}, {""name"": ""calculate_winning_percentage"", ""arguments"": {""team"": ""Bulls"", ""season"": 2020}}]"
+parallel_8,parallel,baseline,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,lost,"[
+  {
+    ""name"": ""database_us_census.get_population"",
+    ""arguments"": {
+      ""area"": ""New York City"",
+      ""type"": ""city"",
+      ""year"": 2000
+    }
+  },
+  {
+    ""name"": ""database_us_census.get_population"",
+    ""arguments"": {
+      ""area"": ""Los Angeles"",
+      ""type"": ""city"",
+      ""year"": 2000
+    }
+  },
+  {
+    ""name"": ""database_us_census.get_population"",
+    ""arguments"": {
+      ""area"": ""Alaska"",
+      ""type"": ""state"",
+      ""year"": 2000
+    }
+  },
+  {
+    ""name"": ""database_us_census.get_population"",
+    ""arguments"": {
+      ""area"": ""USA"",
+      ""type"": ""country"",
+      ""year"": 2000
+    }
+  }
+]","[{""name"": ""database_us_census.get_population"", ""arguments"": {""area"": ""New York City"", ""type"": ""city"", ""year"": 2020}}, {""name"": ""database_us_census.get_population"", ""arguments"": {""area"": ""Los Angeles"", ""type"": ""city"", ""year"": 2020}}, {""name"": ""database_us_census.get_population"", ""arguments"": {""area"": ""Alaska"", ""type"": ""state"", ""year"": 2020}}, {""name"": ""database_us_census.get_population"", ""arguments"": {""area"": ""USA"", ""type"": ""country"", ""year"": 2020}}]"
+parallel_2,parallel,baseline,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,gained,"[
+  {
+    ""name"": ""calculate_resistance"",
+    ""arguments"": {
+      ""length"": 5,
+      ""area"": 0.01,
+      ""resistivity"": ""copper""
+    }
+  }
+]","[{""name"": ""calculate_resistance"", ""arguments"": {""length"": 5, ""area"": 0.01, ""resistivity"": ""copper""}}, {""name"": ""calculate_resistance"", ""arguments"": {""length"": 5, ""area"": 0.01, ""resistivity"": ""aluminum""}}]"
+parallel_144,parallel,baseline,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,lost,"[
+  {""name"": ""math.factorial"", ""arguments"": {""number"": 5}},
+  {""name"": ""math.factorial"", ""arguments"": {""number"": 3}},
+  {""name"": ""math.factorial"", ""arguments"": {""number"": 4}},
+  {""name"": ""math.factorial"", ""arguments"": {""number"": 2}}
+]","{""name"": ""math.factorial"", ""arguments"": {""number"": 5}}, {""name"": ""math.factorial"", ""arguments"": {""number"": 3}}, {""name"": ""math.factorial"", ""arguments"": {""number"": 4}}, {""name"": ""math.factorial"", ""arguments"": {""number"": 2}}}"
+parallel_92,parallel,baseline,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,gained,"[
+  {
+    ""name"": ""get_shortest_driving_distance"",
+    ""arguments"": {
+      ""origin"": ""New York City"",
+      ""destination"": ""Los Angeles""
+    }
+  },
+  {
+    ""name"": ""get_shortest_driving_distance"",
+    ""arguments"": {
+      ""origin"": ""Los Angeles"",
+      ""destination"": ""Miami""
+    }
+  },
+  {
+    ""name"": ""get_shortest_driving_distance"",
+    ""arguments"": {
+      ""origin"": ""Miami"",
+      ""destination"": ""New York City""
+    }
+  }
+]","[{""name"": ""get_shortest_driving_distance"", ""arguments"": {""origin"": ""New York City"", ""destination"": ""Los Angeles"", ""unit"": ""miles""}}, {""name"": ""get_shortest_driving_distance"", ""arguments"": {""origin"": ""Los Angeles"", ""destination"": ""Miami"", ""unit"": ""miles""}}, {""name"": ""get_shortest_driving_distance"", ""arguments"": {""origin"": ""Miami"", ""destination"": ""New York City"", ""unit"": ""miles""}}]"
+parallel_multiple_106,parallel_multiple,baseline,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,gained,"[
+  {
+    ""name"": ""traffic_estimate"",
+    ""arguments"": {
+      ""start_location"": ""San Francisco"",
+      ""end_location"": ""Palo Alto"",
+      ""time_period"": ""now""
+    }
+  },
+  {
+    ""name"": ""calculate_distance"",
+    ""arguments"": {
+      ""start_point"": ""San Francisco"",
+      ""end_point"": ""Palo Alto""
+    }
+  },
+  {
+    ""name"": ""traffic_estimate"",
+    ""arguments"": {
+      ""start_location"": ""Palo Alto"",
+      ""end_location"": ""Los Angeles"",
+      ""time_period"": ""weekend""
+    }
+  },
+  {
+    ""name"": ""weather_forecast"",
+    ""arguments"": {
+      ""location"": ""Los Angeles"",
+      ""days"": 5
+    }
+  }
+]","[{""name"": ""traffic_estimate"", ""arguments"": {""start_location"": ""San Francisco"", ""end_location"": ""Palo Alto"", ""time_period"": ""weekday""}}, {""name"": ""calculate_distance"", ""arguments"": {""start_point"": ""San Francisco"", ""end_point"": ""Palo Alto""}}, {""name"": ""traffic_estimate"", ""arguments"": {""start_location"": ""Palo Alto"", ""end_location"": ""Los Angeles"", ""time_period"": ""weekend""}}, {""name"": ""weather_forecast"", ""arguments"": {""location"": ""Los Angeles"", ""days"": 5}}]"
+parallel_multiple_3,parallel_multiple,baseline,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,lost,"[
+  {
+    ""name"": ""get_rectangle_property"",
+    ""arguments"": {
+      ""perimeter"": 14,
+      ""area"": 15,
+      ""property"": ""length""
+    }
+  },
+  {
+    ""name"": ""get_rectangle_property"",
+    ""arguments"": {
+      ""perimeter"": 14,
+      ""area"": 15,
+      ""property"": ""width""
+    }
+  }
+]","[{""name"": ""get_rectangle_property"", ""arguments"": {""perimeter"": 14, ""area"": 15, ""property"": ""length"", ""tolerance"": 0.1}}, {""name"": ""get_rectangle_property"", ""arguments"": {""perimeter"": 14, ""area"": 15, ""property"": ""width"", ""tolerance"": 0.1}}]"
+simple_python_172,simple_python,baseline,Qwen/Qwen3-4B,Qwen/Qwen3-8B,gained,"{""name"": ""legal_case.fetch"", ""arguments"": {""case_id"": ""R vs Adams"", ""details"": true}}","[{""name"": ""legal_case.fetch"", ""arguments"": {""case_id"": ""R vs Adams"", ""details"": true}}]"
+multiple_174,multiple,baseline,Qwen/Qwen3-4B,Qwen/Qwen3-8B,gained,"{""name"": ""sports_ranking"", ""arguments"": {""team"": ""Manchester United"", ""league"": ""Premier League""}}","[{""name"": ""sports_ranking"", ""arguments"": {""team"": ""Manchester United"", ""league"": ""Premier League""}}]"
+multiple_86,multiple,baseline,Qwen/Qwen3-4B,Qwen/Qwen3-8B,gained,"{""name"": ""BoardGameGeek.recommend"", ""arguments"": {""numPlayers"": 2, ""category"": ""strategy"", ""difficulty"": ""beginner""}}","[{""name"": ""BoardGameGeek.recommend"", ""arguments"": {""numPlayers"": 2, ""category"": ""strategy""}}]"
+multiple_118,multiple,baseline,Qwen/Qwen3-4B,Qwen/Qwen3-8B,gained,"{""name"": ""imdb.find_movies_by_actor"", ""arguments"": {""actor_name"": ""Leonardo DiCaprio"", ""year"": 2010}}","[{""name"": ""imdb.find_movies_by_actor"", ""arguments"": {""actor_name"": ""Leonardo DiCaprio"", ""year"": 2010}}]"
+multiple_146,multiple,baseline,Qwen/Qwen3-4B,Qwen/Qwen3-8B,gained,"{""name"": ""restaurant.find_nearby"", ""arguments"": {""location"": ""Seattle, WA"", ""cuisine"": ""Chinese"", ""max_distance"": 10}}","[{""name"": ""restaurant.find_nearby"", ""arguments"": {""location"": ""Seattle, WA"", ""cuisine"": ""Chinese"", ""max_distance"": 10}}]"
+multiple_120,multiple,baseline,Qwen/Qwen3-4B,Qwen/Qwen3-8B,gained,"{""name"": ""light_travel_time"", ""arguments"": {""distance_in_light_years"": 4}}","[{""name"": ""light_travel_time"", ""arguments"": {""distance_in_light_years"": 4}}]"
+multiple_58,multiple,baseline,Qwen/Qwen3-4B,Qwen/Qwen3-8B,gained,"{""name"": ""lawyer.search"", ""arguments"": {""location"": ""Los Angeles, CA"", ""expertise"": ""Divorce""}}","[{""name"": ""lawyer.search"", ""arguments"": {""location"": ""Los Angeles, CA"", ""expertise"": ""Divorce""}}]"
+parallel_144,parallel,baseline,Qwen/Qwen3-4B,Qwen/Qwen3-8B,gained,"{""name"": ""math.factorial"", ""arguments"": {""number"": 5}}, {""name"": ""math.factorial"", ""arguments"": {""number"": 3}}, {""name"": ""math.factorial"", ""arguments"": {""number"": 4}}, {""name"": ""math.factorial"", ""arguments"": {""number"": 2}}}","[{""name"": ""math.factorial"", ""arguments"": {""number"": 5}}, {""name"": ""math.factorial"", ""arguments"": {""number"": 3}}, {""name"": ""math.factorial"", ""arguments"": {""number"": 4}}, {""name"": ""math.factorial"", ""arguments"": {""number"": 2}}]"
+parallel_multiple_106,parallel_multiple,baseline,Qwen/Qwen3-4B,Qwen/Qwen3-8B,lost,"[{""name"": ""traffic_estimate"", ""arguments"": {""start_location"": ""San Francisco"", ""end_location"": ""Palo Alto"", ""time_period"": ""weekday""}}, {""name"": ""calculate_distance"", ""arguments"": {""start_point"": ""San Francisco"", ""end_point"": ""Palo Alto""}}, {""name"": ""traffic_estimate"", ""arguments"": {""start_location"": ""Palo Alto"", ""end_location"": ""Los Angeles"", ""time_period"": ""weekend""}}, {""name"": ""weather_forecast"", ""arguments"": {""location"": ""Los Angeles"", ""days"": 5}}]","[{""name"": ""traffic_estimate"", ""arguments"": {""start_location"": ""San Francisco"", ""end_location"": ""Palo Alto"", ""time_period"": ""weekend""}}, {""name"": ""calculate_distance"", ""arguments"": {""start_point"": ""San Francisco"", ""end_point"": ""Palo Alto""}}, {""name"": ""traffic_estimate"", ""arguments"": {""start_location"": ""Palo Alto"", ""end_location"": ""Los Angeles"", ""time_period"": ""weekend""}}, {""name"": ""weather_forecast"", ""arguments"": {""location"": ""Los Angeles"", ""days"": 5}}]"
+parallel_multiple_78,parallel_multiple,baseline,Qwen/Qwen3-4B,Qwen/Qwen3-8B,gained,"[{""name"": ""maps.shortest_path"", ""arguments"": {""start_location"": ""New York City"", ""end_location"": ""Metropolitan Museum of Art"", ""mode"": ""walk""}}, {""name"": ""maps.route_times"", ""arguments"": {""route"": ""Metropolitan Museum of Art to New York City"", ""mode"": ""walk""}}, {""name"": ""maps.shortest_path"", ""arguments"": {""start_location"": ""Metropolitan Museum of Art"", ""end_location"": ""Central Park"", ""mode"": ""bike""}}, {""name"": ""maps.route_times"", ""arguments"": {""route"": ""Metropolitan Museum of Art to Central Park"", ""mode"": ""bike""}}]","[{""name"": ""maps.shortest_path"", ""arguments"": {""start_location"": ""New York City"", ""end_location"": ""Metropolitan Museum of Art"", ""mode"": ""walk""}}, {""name"": ""maps.route_times"", ""arguments"": {""route"": ""New York City to Metropolitan Museum of Art"", ""mode"": ""walk""}}, {""name"": ""maps.shortest_path"", ""arguments"": {""start_location"": ""Metropolitan Museum of Art"", ""end_location"": ""Central Park"", ""mode"": ""bike""}}, {""name"": ""maps.route_times"", ""arguments"": {""route"": ""Metropolitan Museum of Art to Central Park"", ""mode"": ""bike""}}]"
+simple_python_172,simple_python,constrained,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,[],"[{""name"": ""legal_case.fetch"", ""arguments"": {""case_id"": ""R vs Adams"", ""details"": true}}]"
+simple_python_225,simple_python,constrained,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,[],"[
+  {
+    ""name"": ""psych_research.get_preference"",
+    ""arguments"": {
+      ""category"": ""reading"",
+      ""option_one"": ""digital reading"",
+      ""option_two"": ""physical books""
+    }
+  }
+]"
+multiple_174,multiple,constrained,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,[],"[
+  {
+    ""name"": ""sports_ranking"",
+    ""arguments"": {
+      ""team"": ""Manchester United"",
+      ""league"": ""Premier League""
+    }
+  }
+]"
+multiple_12,multiple,constrained,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"[
+  {
+    ""name"": ""corporate_finance.calculate_YOY_growth_rate"",
+    ""arguments"": {
+      ""company_name"": ""Tech Inc"",
+      ""year1"": 1000000,
+      ""year1_revenue"": 1000000,
+      ""year2"": 1200000,
+      ""year2_revenue"": 1200000
+    }
+  }
+]","[
+  {
+    ""name"": ""corporate_finance.calculate_YOY_growth_rate"",
+    ""arguments"": {
+      ""company_name"": ""Tech Inc"",
+      ""year1"": 2019,
+      ""year1_revenue"": 1000000,
+      ""year2"": 2020,
+      ""year2_revenue"": 1200000
+    }
+  }
+]"
+parallel_52,parallel,constrained,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"[
+  {""name"": ""restaurant_finder"", ""arguments"": {""location"": ""New York"", ""cuisine"": ""Italian"", ""preferences"": [""Vegetarian"", ""Delivery"", ""Japanese""]}}
+]","[
+  {
+    ""name"": ""restaurant_finder"",
+    ""arguments"": {
+      ""location"": ""New York, NY"",
+      ""cuisine"": ""Italian"",
+      ""preferences"": [""Vegetarian""]
+    }
+  },
+  {
+    ""name"": ""restaurant_finder"",
+    ""arguments"": {
+      ""location"": ""Los Angeles, CA"",
+      ""cuisine"": ""Japanese"",
+      ""preferences"": [""Delivery""]
+    }
+  }
+]"
+parallel_8,parallel,constrained,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"[
+  {
+    ""name"": ""database_us_census.get_population"",
+    ""arguments"": {
+      ""area"": ""New York City, NY"",
+      ""type"": ""city"",
+      ""year"": 2023
+    }
+  },
+  {
+    ""name"": ""database_us_census.get_population"",
+    ""arguments"": {
+      ""area"": ""Los Angeles, CA"",
+      ""type"": ""city"",
+      ""year"": 2023
+    }
+  },
+  {
+    ""name"": ""database_us_census.get_population"",
+    ""arguments"": {
+      ""area"": ""Alaska, USA"",
+      ""type"": ""country""
+    }
+  }
+]","[
+  {
+    ""name"": ""database_us_census.get_population"",
+    ""arguments"": {
+      ""area"": ""New York City"",
+      ""type"": ""city"",
+      ""year"": 2000
+    }
+  },
+  {
+    ""name"": ""database_us_census.get_population"",
+    ""arguments"": {
+      ""area"": ""Los Angeles"",
+      ""type"": ""city"",
+      ""year"": 2000
+    }
+  },
+  {
+    ""name"": ""database_us_census.get_population"",
+    ""arguments"": {
+      ""area"": ""Alaska"",
+      ""type"": ""state"",
+      ""year"": 2000
+    }
+  },
+  {
+    ""name"": ""database_us_census.get_population"",
+    ""arguments"": {
+      ""area"": ""USA"",
+      ""type"": ""country"",
+      ""year"": 2000
+    }
+  }
+]"
+parallel_149,parallel,constrained,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,[],"[
+  {
+    ""name"": ""calculate_distance"",
+    ""arguments"": {
+      ""body1"": ""Mars"",
+      ""body2"": ""Venus"",
+      ""unit"": ""miles""
+    }
+  },
+  {
+    ""name"": ""calculate_distance"",
+    ""arguments"": {
+      ""body1"": ""Mars"",
+      ""body2"": ""Jupiter"",
+      ""unit"": ""miles""
+    }
+  }
+]"
+parallel_144,parallel,constrained,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,[],"[
+  {""name"": ""math.factorial"", ""arguments"": {""number"": 5}},
+  {""name"": ""math.factorial"", ""arguments"": {""number"": 3}},
+  {""name"": ""math.factorial"", ""arguments"": {""number"": 4}},
+  {""name"": ""math.factorial"", ""arguments"": {""number"": 2}}
+]"
+parallel_10,parallel,constrained,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,[],"[
+  {
+    ""name"": ""math.pythagoras"",
+    ""arguments"": {
+      ""a"": 3,
+      ""b"": 4
+    }
+  },
+  {
+    ""name"": ""math.pythagoras"",
+    ""arguments"": {
+      ""a"": 5,
+      ""b"": 12
+    }
+  }
+]"
+parallel_multiple_153,parallel_multiple,constrained,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"[
+  {
+    ""name"": ""run_linear_regression"",
+    ""arguments"": {
+      ""predictors"": [""age"", ""income"", ""education level""],
+      ""target"": ""job satisfaction"",
+      ""standardize"": true
+    }
+  },
+  {
+    ""name"": ""travel_itinerary_generator"",
+    ""arguments"": {
+      ""destination"": ""Paris"",
+      ""days"": 7,
+      ""daily_budget"": 200,
+      ""exploration_type"": ""urban""
+    }
+  },
+  {
+    ""name"": ""cooking_conversion.convert"",
+    ""arguments"": {
+      ""quantity"": 2,
+      ""from_unit"": ""cups"",
+      ""to_unit"": ""grams"",
+      ""item"": ""flour""
+    }
+  },
+  {
+    ""name"": ""find_recipe"",
+    ""arguments"": {
+      ""recipeName"": ""Chicken Alfredo""
+    }
+  }
+]","[
+  {
+    ""name"": ""travel_itinerary_generator"",
+    ""arguments"": {
+      ""destination"": ""Paris"",
+      ""days"": 7,
+      ""daily_budget"": 200,
+      ""exploration_type"": ""urban""
+    }
+  },
+  {
+    ""name"": ""cooking_conversion.convert"",
+    ""arguments"": {
+      ""quantity"": 2,
+      ""from_unit"": ""cups"",
+      ""to_unit"": ""grams"",
+      ""item"": ""flour""
+    }
+  },
+  {
+    ""name"": ""find_recipe"",
+    ""arguments"": {
+      ""recipeName"": ""Chicken Alfredo"",
+      ""maxCalories"": 800
+    }
+  },
+  {
+    ""name"": ""run_linear_regression"",
+    ""arguments"": {
+      ""predictors"": [""age"", ""income"", ""education level""],
+      ""target"": ""job satisfaction"",
+      ""standardize"": true
+    }
+  }
+]"
+parallel_multiple_105,parallel_multiple,constrained,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"[
+  {
+    ""name"": ""geodistance.find"",
+    ""arguments"": {
+      ""origin"": ""London"",
+      ""destination"": ""Paris"",
+      ""unit"": ""miles""
+    }
+  },
+  {
+    ""name"": ""timezones.get_difference"",
+    ""arguments"": {
+      ""city1"": ""New York"",
+      ""city2"": ""London""
+    }
+  },
+  {
+    ""name"": ""flights.search"",
+    ""arguments"": {
+      ""from_city"": ""New York"",
+      ""to_city"": ""London"",
+      ""date"": ""next friday""
+    }
+  },
+  {
+    ""name"": ""geodistance.find"",
+    ""arguments"": {
+      ""origin"": ""Paris"",
+      ""destination"": ""New York"",
+      ""unit"": ""miles""
+    }
+  }
+]","[
+  {
+    ""name"": ""geodistance.find"",
+    ""arguments"": {
+      ""origin"": ""New York"",
+      ""destination"": ""London"",
+      ""unit"": ""kilometers""
+    }
+  },
+  {
+    ""name"": ""timezones.get_difference"",
+    ""arguments"": {
+      ""city1"": ""New York"",
+      ""city2"": ""London""
+    }
+  },
+  {
+    ""name"": ""flights.search"",
+    ""arguments"": {
+      ""from_city"": ""New York"",
+      ""to_city"": ""London"",
+      ""date"": ""next friday""
+    }
+  },
+  {
+    ""name"": ""geodistance.find"",
+    ""arguments"": {
+      ""origin"": ""London"",
+      ""destination"": ""Paris"",
+      ""unit"": ""miles""
+    }
+  }
+]"
+parallel_multiple_185,parallel_multiple,constrained,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"[
+  {
+    ""name"": ""metropolitan_museum.get_top_artworks"",
+    ""arguments"": {
+      ""number"": 10,
+      ""sort_by"": ""popularity""
+    }
+  },
+  {
+    ""name"": ""metropolitan_museum.get_top_artworks"",
+    ""arguments"": {
+      ""number"": 5,
+      ""sort_by"": ""chronological""
+    }
+  },
+  {
+    ""name"": ""lawsuit_search"",
+    ""arguments"": {
+      ""company"": ""Google"",
+      ""start_date"": ""2020-01-01"",
+      ""location"": ""California""
+    }
+  },
+  {
+    ""name"": ""lawsuit_search"",
+    ""arguments"": {
+      ""company"": ""Microsoft"",
+      ""start_date"": ""2018-01-01"",
+      ""location"": ""New York""
+    }
+  }
+]","[
+  {
+    ""name"": ""metropolitan_museum.get_top_artworks"",
+    ""arguments"": {
+      ""number"": 10,
+      ""sort_by"": ""popularity""
+    }
+  },
+  {
+    ""name"": ""metropolitan_museum.get_top_artworks"",
+    ""arguments"": {
+      ""number"": 5,
+      ""sort_by"": ""chronological""
+    }
+  },
+  {
+    ""name"": ""lawsuit_search"",
+    ""arguments"": {
+      ""company"": ""Google"",
+      ""start_date"": ""2020-01-01"",
+      ""location"": ""California"",
+      ""status"": ""ongoing""
+    }
+  },
+  {
+    ""name"": ""lawsuit_search"",
+    ""arguments"": {
+      ""company"": ""Microsoft"",
+      ""start_date"": ""2018-01-01"",
+      ""location"": ""New York"",
+      ""status"": ""settled""
+    }
+  }
+]"
+parallel_multiple_116,parallel_multiple,constrained,Qwen/Qwen3-0.6B,Qwen/Qwen3-1.7B,gained,"[
+  {""name"": ""exhibition_info"", ""arguments"": {""museum_name"": ""Louvre"", ""month"": 3}},
+  {""name"": ""restaurant_info"", ""arguments"": {""location"": ""Paris"", ""food_type"": ""Italian""}}
+]","[
+  {
+    ""name"": ""exhibition_info"",
+    ""arguments"": {
+      ""museum_name"": ""Louvre"",
+      ""month"": 3
+    }
+  },
+  {
+    ""name"": ""restaurant_info"",
+    ""arguments"": {
+      ""location"": ""Paris"",
+      ""food_type"": ""Italian""
+    }
+  },
+  {
+    ""name"": ""restaurant_info"",
+    ""arguments"": {
+      ""location"": ""Paris"",
+      ""food_type"": ""Chinese""
+    }
+  }
+]"
+multiple_86,multiple,constrained,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,lost,"[
+  {
+    ""name"": ""BoardGameGeek.recommend"",
+    ""arguments"": {
+      ""numPlayers"": 2,
+      ""category"": ""strategy""
+    }
+  }
+]","[{""name"": ""BoardGameGeek.recommend"", ""arguments"": {""numPlayers"": 2, ""category"": ""strategy"", ""difficulty"": ""beginner""}}, {""name"": ""AmazonGameStore.recommend"", ""arguments"": {""numOfPlayers"": 2, ""category"": ""strategy""}}]"
+multiple_91,multiple,constrained,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,lost,"[
+  {
+    ""name"": ""recipe.find"",
+    ""arguments"": {
+      ""mainIngredient"": ""apple"",
+      ""ingredientLimit"": 4
+    }
+  }
+]","[{""name"": ""recipe.find"", ""arguments"": {""mainIngredient"": ""apple"", ""ingredientLimit"": 5}}]"
+multiple_58,multiple,constrained,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,gained,"[{""name"": ""doctor.search"", ""arguments"": {""location"": ""Los Angeles, CA"", ""specialization"": ""Gynecology""}}]","[{""name"": ""lawyer.search"", ""arguments"": {""location"": ""Los Angeles, CA"", ""expertise"": ""Divorce""}}]"
+parallel_187,parallel,constrained,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,gained,"[
+  {
+    ""name"": ""get_air_quality"",
+    ""arguments"": {
+      ""location"": ""New York City"",
+      ""detail"": true
+    }
+  },
+  {
+    ""name"": ""get_air_quality"",
+    ""arguments"": {
+      ""location"": ""New York City"",
+      ""detail"": true
+    }
+  },
+  {
+    ""name"": ""get_air_quality"",
+    ""arguments"": {
+      ""location"": ""New York City"",
+      ""detail"": true
+    }
+  }
+]","[
+  {""name"": ""get_air_quality"", ""arguments"": {""location"": ""New York City"", ""detail"": true, ""historical"": ""2023-05-05""}},
+  {""name"": ""get_air_quality"", ""arguments"": {""location"": ""New York City"", ""detail"": true, ""historical"": ""2023-05-04""}},
+  {""name"": ""get_air_quality"", ""arguments"": {""location"": ""New York City"", ""detail"": true, ""historical"": ""2023-05-03""}}
+]"
+parallel_46,parallel,constrained,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,gained,"[
+  {
+    ""name"": ""calculate_winning_percentage"",
+    ""arguments"": {
+      ""team"": ""Lakers"",
+      ""season"": 2018
+    }
+  },
+  {
+    ""name"": ""calculate_winning_percentage"",
+    ""arguments"": {
+      ""team"": ""Bulls"",
+      ""season"": 2020
+    }
+  }
+]","[{""name"": ""calculate_winning_percentage"", ""arguments"": {""team"": ""Lakers"", ""season"": 2018}}, {""name"": ""calculate_winning_percentage"", ""arguments"": {""team"": ""Bulls"", ""season"": 2018}}, {""name"": ""calculate_winning_percentage"", ""arguments"": {""team"": ""Lakers"", ""season"": 2020}}, {""name"": ""calculate_winning_percentage"", ""arguments"": {""team"": ""Bulls"", ""season"": 2020}}]"
+parallel_8,parallel,constrained,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,lost,"[
+  {
+    ""name"": ""database_us_census.get_population"",
+    ""arguments"": {
+      ""area"": ""New York City"",
+      ""type"": ""city"",
+      ""year"": 2000
+    }
+  },
+  {
+    ""name"": ""database_us_census.get_population"",
+    ""arguments"": {
+      ""area"": ""Los Angeles"",
+      ""type"": ""city"",
+      ""year"": 2000
+    }
+  },
+  {
+    ""name"": ""database_us_census.get_population"",
+    ""arguments"": {
+      ""area"": ""Alaska"",
+      ""type"": ""state"",
+      ""year"": 2000
+    }
+  },
+  {
+    ""name"": ""database_us_census.get_population"",
+    ""arguments"": {
+      ""area"": ""USA"",
+      ""type"": ""country"",
+      ""year"": 2000
+    }
+  }
+]","[{""name"": ""database_us_census.get_population"", ""arguments"": {""area"": ""New York City"", ""type"": ""city"", ""year"": 2020}}, {""name"": ""database_us_census.get_population"", ""arguments"": {""area"": ""Los Angeles"", ""type"": ""city"", ""year"": 2020}}, {""name"": ""database_us_census.get_population"", ""arguments"": {""area"": ""Alaska"", ""type"": ""state"", ""year"": 2020}}, {""name"": ""database_us_census.get_population"", ""arguments"": {""area"": ""USA"", ""type"": ""country"", ""year"": 2020}}]"
+parallel_2,parallel,constrained,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,gained,"[
+  {
+    ""name"": ""calculate_resistance"",
+    ""arguments"": {
+      ""length"": 5,
+      ""area"": 0.01,
+      ""resistivity"": ""copper""
+    }
+  }
+]","[{""name"": ""calculate_resistance"", ""arguments"": {""length"": 5, ""area"": 0.01, ""resistivity"": ""copper""}}, {""name"": ""calculate_resistance"", ""arguments"": {""length"": 5, ""area"": 0.01, ""resistivity"": ""aluminum""}}]"
+parallel_92,parallel,constrained,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,gained,"[
+  {
+    ""name"": ""get_shortest_driving_distance"",
+    ""arguments"": {
+      ""origin"": ""New York City"",
+      ""destination"": ""Los Angeles""
+    }
+  },
+  {
+    ""name"": ""get_shortest_driving_distance"",
+    ""arguments"": {
+      ""origin"": ""Los Angeles"",
+      ""destination"": ""Miami""
+    }
+  },
+  {
+    ""name"": ""get_shortest_driving_distance"",
+    ""arguments"": {
+      ""origin"": ""Miami"",
+      ""destination"": ""New York City""
+    }
+  }
+]","[{""name"": ""get_shortest_driving_distance"", ""arguments"": {""origin"": ""New York City"", ""destination"": ""Los Angeles"", ""unit"": ""miles""}}, {""name"": ""get_shortest_driving_distance"", ""arguments"": {""origin"": ""Los Angeles"", ""destination"": ""Miami"", ""unit"": ""miles""}}, {""name"": ""get_shortest_driving_distance"", ""arguments"": {""origin"": ""Miami"", ""destination"": ""New York City"", ""unit"": ""miles""}}]"
+parallel_multiple_106,parallel_multiple,constrained,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,gained,"[
+  {
+    ""name"": ""traffic_estimate"",
+    ""arguments"": {
+      ""start_location"": ""San Francisco"",
+      ""end_location"": ""Palo Alto"",
+      ""time_period"": ""now""
+    }
+  },
+  {
+    ""name"": ""calculate_distance"",
+    ""arguments"": {
+      ""start_point"": ""San Francisco"",
+      ""end_point"": ""Palo Alto""
+    }
+  },
+  {
+    ""name"": ""traffic_estimate"",
+    ""arguments"": {
+      ""start_location"": ""Palo Alto"",
+      ""end_location"": ""Los Angeles"",
+      ""time_period"": ""weekend""
+    }
+  },
+  {
+    ""name"": ""weather_forecast"",
+    ""arguments"": {
+      ""location"": ""Los Angeles"",
+      ""days"": 5
+    }
+  }
+]","[{""name"": ""traffic_estimate"", ""arguments"": {""start_location"": ""San Francisco"", ""end_location"": ""Palo Alto"", ""time_period"": ""weekday""}}, {""name"": ""calculate_distance"", ""arguments"": {""start_point"": ""San Francisco"", ""end_point"": ""Palo Alto""}}, {""name"": ""traffic_estimate"", ""arguments"": {""start_location"": ""Palo Alto"", ""end_location"": ""Los Angeles"", ""time_period"": ""weekend""}}, {""name"": ""weather_forecast"", ""arguments"": {""location"": ""Los Angeles"", ""days"": 5}}]"
+parallel_multiple_3,parallel_multiple,constrained,Qwen/Qwen3-1.7B,Qwen/Qwen3-4B,lost,"[
+  {
+    ""name"": ""get_rectangle_property"",
+    ""arguments"": {
+      ""perimeter"": 14,
+      ""area"": 15,
+      ""property"": ""length""
+    }
+  },
+  {
+    ""name"": ""get_rectangle_property"",
+    ""arguments"": {
+      ""perimeter"": 14,
+      ""area"": 15,
+      ""property"": ""width""
+    }
+  }
+]","[{""name"": ""get_rectangle_property"", ""arguments"": {""perimeter"": 14, ""area"": 15, ""property"": ""length"", ""tolerance"": 0.1}}, {""name"": ""get_rectangle_property"", ""arguments"": {""perimeter"": 14, ""area"": 15, ""property"": ""width"", ""tolerance"": 0.1}}]"
+multiple_86,multiple,constrained,Qwen/Qwen3-4B,Qwen/Qwen3-8B,gained,"[{""name"": ""BoardGameGeek.recommend"", ""arguments"": {""numPlayers"": 2, ""category"": ""strategy"", ""difficulty"": ""beginner""}}, {""name"": ""AmazonGameStore.recommend"", ""arguments"": {""numOfPlayers"": 2, ""category"": ""strategy""}}]","[{""name"": ""BoardGameGeek.recommend"", ""arguments"": {""numPlayers"": 2, ""category"": ""strategy""}}]"
+parallel_multiple_106,parallel_multiple,constrained,Qwen/Qwen3-4B,Qwen/Qwen3-8B,lost,"[{""name"": ""traffic_estimate"", ""arguments"": {""start_location"": ""San Francisco"", ""end_location"": ""Palo Alto"", ""time_period"": ""weekday""}}, {""name"": ""calculate_distance"", ""arguments"": {""start_point"": ""San Francisco"", ""end_point"": ""Palo Alto""}}, {""name"": ""traffic_estimate"", ""arguments"": {""start_location"": ""Palo Alto"", ""end_location"": ""Los Angeles"", ""time_period"": ""weekend""}}, {""name"": ""weather_forecast"", ""arguments"": {""location"": ""Los Angeles"", ""days"": 5}}]","[{""name"": ""traffic_estimate"", ""arguments"": {""start_location"": ""San Francisco"", ""end_location"": ""Palo Alto"", ""time_period"": ""weekend""}}, {""name"": ""calculate_distance"", ""arguments"": {""start_point"": ""San Francisco"", ""end_point"": ""Palo Alto""}}, {""name"": ""traffic_estimate"", ""arguments"": {""start_location"": ""Palo Alto"", ""end_location"": ""Los Angeles"", ""time_period"": ""weekend""}}, {""name"": ""weather_forecast"", ""arguments"": {""location"": ""Los Angeles"", ""days"": 5}}]"
+parallel_multiple_78,parallel_multiple,constrained,Qwen/Qwen3-4B,Qwen/Qwen3-8B,gained,"[{""name"": ""maps.shortest_path"", ""arguments"": {""start_location"": ""New York City"", ""end_location"": ""Metropolitan Museum of Art"", ""mode"": ""walk""}}, {""name"": ""maps.route_times"", ""arguments"": {""route"": ""Metropolitan Museum of Art to New York City"", ""mode"": ""walk""}}, {""name"": ""maps.shortest_path"", ""arguments"": {""start_location"": ""Metropolitan Museum of Art"", ""end_location"": ""Central Park"", ""mode"": ""bike""}}, {""name"": ""maps.route_times"", ""arguments"": {""route"": ""Metropolitan Museum of Art to Central Park"", ""mode"": ""bike""}}]","[{""name"": ""maps.shortest_path"", ""arguments"": {""start_location"": ""New York City"", ""end_location"": ""Metropolitan Museum of Art"", ""mode"": ""walk""}}, {""name"": ""maps.route_times"", ""arguments"": {""route"": ""New York City to Metropolitan Museum of Art"", ""mode"": ""walk""}}, {""name"": ""maps.shortest_path"", ""arguments"": {""start_location"": ""Metropolitan Museum of Art"", ""end_location"": ""Central Park"", ""mode"": ""bike""}}, {""name"": ""maps.route_times"", ""arguments"": {""route"": ""Metropolitan Museum of Art to Central Park"", ""mode"": ""bike""}}]"
